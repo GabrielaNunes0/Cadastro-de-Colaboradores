@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Colaboradores</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body class="w3-light-grey">
+
+    <div class="w3-container w3-card-4 w3-white w3-margin" style="max-width:600px;">
+        <h2 class="w3-center">Cadastro de Novos Colaboradores</h2>
+
+        <form class="w3-container" action="processaCadastro.php" method="POST">
+            
+            <label class="w3-text-blue"><b>Nome Completo</b></label>
+            <input class="w3-input w3-border" type="text" name="nome_completo" required>
+
+            <label class="w3-text-blue"><b>Idade</b></label>
+            <input class="w3-input w3-border" type="number" name="idade_colaborador" required>
+
+            <label class="w3-text-blue"><b>Profissão</b></label>
+            <input class="w3-input w3-border" type="text" name="profissao_colaborador" required>
+
+            <label class="w3-text-blue"><b>Salário Pretendido (R$)</b></label>
+            <input class="w3-input w3-border" type="number" step="0.01" name="salario_pretendido" required>
+
+            <label class="w3-text-blue"><b>Experiência Anterior</b></label>
+            <textarea class="w3-input w3-border" name="experiencia_anterior" rows="5" required></textarea>
+
+            <br>
+            <button class="w3-button w3-blue w3-block" type="submit">Enviar Cadastro</button>
+        </form>
+    </div>
+
+</body>
+</html>
